@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TeachWebsite</title>
+    <link rel="stylesheet" href="listofteachstyl.css">
+</head>
+<body>
+              <!-- header start -->
+              <header>
+                <div class="contianer">
+                        <nav class="main-nav">
+                                <div class="nav-right">
+                                    <a href="Mainpage.html"><img src="💻_ UI page/Home page/parisa/logo.svg" alt="logo"></a>
+                                    <ul>
+                                        <li><a href="Mainpage.html">صفحه اصلی</a></li>
+                                        <li><a href="CoursesPage.html">معرفی دوره ها</a></li>
+                                        <li><a href="TeacherPage.html">لیست اساتید</a></li>
+                                        <li><a href="ListOfTeacher.html">سوالات متداول</a></li>
+                                        <li><a href="#about-us">درباره ما</a></li>
+                                    </ul>
+                                </div>
+                                <div class="nav-left">
+                                       <a href="loginPage.html"> <button class="Enter">
+                                            ورود/ثبت نام
+                                        </button></a>
+                                </div>
+                        </nav>
+               
+ 
+                  
+         </header>   
+         <!-- header end -->
+        
+         <a href="CoursesPage.html">
+            <div class="slider">
+           <div class="slides">
+         
+             <div class="slide active">
+               <img src="banner/image.png" alt="">
+             </div>
+         
+             <div class="slide">
+               <img src="banner/image1.png" alt="">
+             </div>
+         
+             <div class="slide">
+               <img src="banner/image2.png" alt="">
+             </div>
+         
+           </div>
+        </a>
+           <button class="nav prev">‹</button>
+           <button class="nav next">›</button>
+         </div>
+        
+         
+         <script>const slides = document.querySelectorAll('.slide');
+            let current = 0;
+            const intervalTime = 5000;
+            
+            function showSlide(index) {
+              slides.forEach(slide => slide.classList.remove('active'));
+              slides[index].classList.add('active');
+            }
+            
+            function nextSlide() {
+              current = (current + 1) % slides.length;
+              showSlide(current);
+            }
+            
+            function prevSlide() {
+              current = (current - 1 + slides.length) % slides.length;
+              showSlide(current);
+            }
+            
+            document.querySelector('.next').addEventListener('click', () => {
+              nextSlide();
+              resetInterval();
+            });
+            
+            document.querySelector('.prev').addEventListener('click', () => {
+              prevSlide();
+              resetInterval();
+            });
+            
+            let slideInterval = setInterval(nextSlide, intervalTime);
+            
+            function resetInterval() {
+              clearInterval(slideInterval);
+              slideInterval = setInterval(nextSlide, intervalTime);
+            }
+            </script>
+            
+            <section class="faq-section">
+                <h2 class="faq-title">سوالات متداول</h2>
+              
+                <div class="faq-item">
+                  <button class="faq-question">
+                    نحوه ثبت‌نام در دوره‌ها
+                    <span>+</span>
+                  </button>
+                  <div class="faq-answer">
+                    <p>
+                      برای ثبت‌نام در دوره‌ها، وارد صفحه دوره مورد نظر شوید،
+                      روی دکمه ثبت‌نام کلیک کرده و مراحل پرداخت را تکمیل نمایید.
+                    </p>
+                  </div>
+                </div>
+              
+                <div class="faq-item">
+                  <button class="faq-question">
+                    نحوه رزرو جلسه مشاوره با استاد
+                    <span>+</span>
+                  </button>
+                  <div class="faq-answer">
+                    <p>
+                      برای رزرو جلسه مشاوره، به بخش مشاوره مراجعه کنید،
+                      استاد دلخواه را انتخاب کرده و زمان مناسب را رزرو نمایید.
+                    </p>
+                  </div>
+                </div>
+              
+                <div class="faq-item">
+                  <button class="faq-question">
+                    تفاوت دوره‌های حضوری و آنلاین
+                    <span>+</span>
+                  </button>
+                  <div class="faq-answer">
+                    <p>
+                      دوره‌های حضوری نیاز به حضور فیزیکی دارند،
+                      اما دوره‌های آنلاین بدون محدودیت مکانی بوده
+                      و محتوای آموزشی همیشه در دسترس است.
+                    </p>
+                  </div>
+                </div>
+              
+              </section>
+              
+              <script>
+                const items = document.querySelectorAll('.faq-item');
+              
+                items.forEach(item => {
+                  const question = item.querySelector('.faq-question');
+                  const answer = item.querySelector('.faq-answer');
+                  const icon = item.querySelector('span');
+              
+                  question.addEventListener('click', () => {
+                    const isOpen = answer.style.height && answer.style.height !== '0px';
+              
+                    // بستن همه
+                    items.forEach(i => {
+                      i.querySelector('.faq-answer').style.height = '0px';
+                      i.querySelector('span').style.transform = 'rotate(0deg)';
+                    });
+              
+                    // باز کردن آیتم فعلی
+                    if (!isOpen) {
+                      answer.style.height = answer.scrollHeight + 'px';
+                      icon.style.transform = 'rotate(45deg)';
+                    }
+                  });
+                });
+              </script>
+               <!-- start footer -->
+ <footer class="footer">
+    <div class="footer-container">
+  
+      
+      <div class="footer-col">
+        <p class="footer-desc">
+          مهارت داشتن چیزی جز استمرار در یادگیری نیست!
+        </p>
+  
+        <div class="socials">
+          <a href="#">f</a>
+          <a href="#">in</a>
+          <a href="#">🐦</a>
+          <a href="#">▶</a>
+        </div>
+      </div>
+  
+      <!-- ستون 2 -->
+      <div class="footer-col">
+        <h4>دوره‌های SpeakUp</h4>
+        <ul>
+          <li><a href="#">آموزش پایتون</a></li>
+          <li><a href="#">آموزش وردپرس</a></li>
+          <li><a href="#">آموزش جاوااسکریپت</a></li>
+        </ul>
+      </div>
+  
+      <!-- ستون 3 -->
+      <div class="footer-col">
+        <h4>محصولات</h4>
+        <ul>
+          <li><a href="#">صفحه اصلی</a></li>
+          <li><a href="#">درباره ما</a></li>
+          <li><a href="#">دوره ها</a></li>
+        </ul>
+      </div>
+  
+      <!-- ستون 4 -->
+      <div class="footer-col">
+        <h4>اطلاعات تماس</h4>
+        <ul class="contact">
+          <li>📞 09333474866</li>
+          <li>✉ info@speakup.we</li>
+          <li>📍 تهران، میدان آزادی</li>
+        </ul>
+      </div>
+  
+    </div>
+  
+    <div class="footer-bottom">
+      <p>© 2023 SpeakUp. تمامی حقوق محفوظ است.</p>
+  
+      <div class="footer-links">
+        <a href="#">قوانین و شرایط</a>
+        <a href="#">حریم خصوصی</a>
+      </div>
+    </div>
+  </footer>
+    <!-- end footer -->
+
+       
+         
+</body>

@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TeachWebsite</title>
+    <link rel="stylesheet" href="SignpageStyle.css">
+</head>
+<body>
+                      <!-- header start -->
+                      <header>
+                        <div class="contianer">
+                                <nav class="main-nav">
+                                        <div class="nav-right">
+                                            <a href="Mainpage.html"><img src="💻_ UI page/Home page/parisa/logo.svg" alt="logo"></a>
+                                            <ul>
+                                                <li><a href="Mainpage.html">صفحه اصلی</a></li>
+                                                <li><a href="CoursesPage.html">معرفی دوره ها</a></li>
+                                                <li><a href="TeacherPage.html">لیست اساتید</a></li>
+                                                <li><a href="ListOfTeacher.html">سوالات متداول</a></li>
+                                                <li><a href="#about-us">درباره ما</a></li>
+                                            </ul>
+                                        </div>
+                                        <div class="nav-left">
+                                                <a href="loginPage.html"><button  class="Enter">
+                                                    ورود/ثبت نام
+                                                </button></a>
+                                        </div>
+                                </nav>
+                       
+         
+                          
+                 </header>   
+                 <!-- header end --->
+                 <form id="registerForm" class="login-form">
+                    <h2>فرم ثبت‌نام</h2>
+                  
+                    <input type="text" id="fullname" placeholder="نام و نام خانوادگی">
+                    <input type="text" id="phone" placeholder="شماره تلفن شما">
+                    <input type="email" id="email" placeholder="ایمیل">
+                    <input type="text" id="major" placeholder="رشته تحصیلی">
+                  
+                    <button type="submit">ثبت‌نام</button>
+                  
+                    <!-- پیام نتیجه -->
+                    <p id="registerMessage" class="message"></p>
+                  </form>
+                  <script>
+                    const form = document.getElementById("registerForm");
+                    const message = document.getElementById("registerMessage");
+                  
+                    form.addEventListener("submit", function (e) {
+                      e.preventDefault(); // جلوگیری از رفرش
+                  
+                      const fullname = document.getElementById("fullname").value.trim();
+                      const phone = document.getElementById("phone").value.trim();
+                      const email = document.getElementById("email").value.trim();
+                      const major = document.getElementById("major").value.trim();
+                  
+                      // الگوی شماره موبایل ایران (11 رقم و شروع با 09)
+                      const phonePattern = /^09\d{9}$/;
+                  
+                      // بررسی خالی بودن فیلدها
+                      if (!fullname || !phone || !email || !major) {
+                        showError("لطفاً تمام فیلدها را پر کنید");
+                        return;
+                      }
+                  
+                      // بررسی شماره تلفن
+                      if (!phonePattern.test(phone)) {
+                        showError("شماره تلفن باید ۱۱ رقمی و با 09 شروع شود");
+                        return;
+                      }
+                  
+                      // موفقیت
+                      message.textContent = "ثبت‌نام شما با موفقیت انجام شد ✔";
+                      message.className = "message success";
+                      message.style.display = "block";
+                    });
+                  
+                    function showError(text) {
+                      message.textContent = text;
+                      message.className = "message error";
+                      message.style.display = "block";
+                    }
+                  </script>
+                  <!-- start footer -->
+       <footer class="footer">
+        <div class="footer-container">
+      
+          
+          <div class="footer-col">
+            <p class="footer-desc">
+              مهارت داشتن چیزی جز استمرار در یادگیری نیست!
+            </p>
+      
+            <div class="socials">
+              <a href="#">f</a>
+              <a href="#">in</a>
+              <a href="#">🐦</a>
+              <a href="#">▶</a>
+            </div>
+          </div>
+      
+          <!-- ستون 2 -->
+          <div class="footer-col">
+            <h4>دوره‌های SpeakUp</h4>
+            <ul>
+              <li><a href="#">آموزش پایتون</a></li>
+              <li><a href="#">آموزش وردپرس</a></li>
+              <li><a href="#">آموزش جاوااسکریپت</a></li>
+            </ul>
+          </div>
+      
+          <!-- ستون 3 -->
+          <div class="footer-col">
+            <h4>محصولات</h4>
+            <ul>
+              <li><a href="#">صفحه اصلی</a></li>
+              <li><a href="#">درباره ما</a></li>
+              <li><a href="#">دوره ها</a></li>
+            </ul>
+          </div>
+      
+          <!-- ستون 4 -->
+          <div class="footer-col">
+            <h4>اطلاعات تماس</h4>
+            <ul class="contact">
+              <li>📞 09333474866</li>
+              <li>✉ info@speakup.we</li>
+              <li>📍 تهران، میدان آزادی</li>
+            </ul>
+          </div>
+      
+        </div>
+      
+        <div class="footer-bottom">
+          <p>© 2023 SpeakUp. تمامی حقوق محفوظ است.</p>
+      
+          <div class="footer-links">
+            <a href="#">قوانین و شرایط</a>
+            <a href="#">حریم خصوصی</a>
+          </div>
+        </div>
+      </footer>
+        <!-- end footer -->
+                  
+                  
+</body>

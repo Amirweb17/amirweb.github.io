@@ -1,0 +1,340 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    align-items: center;
+
+}
+@font-face {
+    font-family:" iransans";
+    src: url(A-Iranian-Sans/Iranian\ Sans.ttf);
+}
+body{
+    font-size: 16px;
+    font-family: " iransans";
+    background: #F3F7FC;
+      animation: slideDown 1.4s cubic-bezier(0.25, 0.1, 0.25, 1)
+    
+}
+@keyframes slideDown {
+  0% {
+    transform: translateY(-80px); 
+    opacity: 0;
+  }
+  100% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+/* header start */
+a{
+    text-decoration: none;
+    color: #404040;
+}
+ul{
+    list-style: none;
+    padding-left: 40px;
+}
+header{
+    font-family: " iransans";
+    font-size: bold;
+
+}
+.contianer{
+    max-width: 1200px;
+    margin: auto;
+
+}
+.main-nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0; 
+}
+.main-nav .nav-right{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+ul{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-right: 20px;
+    
+}
+li{
+    padding-right: 10px;
+    color: #404040;
+    
+  
+}
+
+
+ul li {
+    list-style: none;
+    display: inline-block;
+    margin: 0 15px;
+    position: relative;
+    cursor: pointer;
+    color: #333;
+    transition: color 0.3s ease, font-weight 0.3s ease;
+  }
+  
+  ul li::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+    width: 0;
+    height: 2px;
+    background: currentColor;
+    transition: width 0.3s ease;
+  }
+  
+  ul li:hover {
+    color: #007bff;      
+       
+  }
+  
+  ul li:hover::after {
+    width: 100%;         
+  }
+
+  button {
+    padding: 12px 28px;
+    font-size: 16px;
+    border-radius: 10px;
+    border: none;
+    background: #1e90ff;
+    color: white;
+    cursor: pointer;
+    transition: 0.4s ease;
+    font-weight: 300px;
+    font-family: "iransans";
+  }
+  
+  button:hover {
+    box-shadow: 0 0 15px #1e90ff, 0 0 40px #1e90ff;
+  }
+  h1{
+    margin-top: 20px;
+    margin-right: 80px;
+  }
+  
+/* <!-- header end --> */
+.login-form {
+    width: 340px;
+    margin: 80px auto;
+    padding: 30px;
+    background: #ffffff;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    direction: rtl;
+    text-align: center;
+    font-family: sans-serif;
+  }
+  
+  .login-form h2 {
+    margin-bottom: 20px;
+    color: #2f5bea;
+  }
+  
+  .login-form input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 14px;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+    font-size: 14px;
+  }
+  
+  .login-form input:focus {
+    outline: none;
+    border-color: #2f5bea;
+  }
+  
+  .login-form button {
+    width: 100%;
+    padding: 12px;
+    background: #2f5bea;
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 15px;
+    transition: 0.3s;
+  }
+  
+  .login-form button:hover {
+    background: #2448c5;
+  }
+  
+  /* پیام‌ها */
+  .message {
+    margin-top: 14px;
+    font-size: 14px;
+    display: none;
+  }
+  
+  .message.success {
+    color: green;
+  }
+  
+  .message.error {
+    color: red;
+  }
+   /* start footer */
+
+
+
+/* فوتر */
+.footer {
+    background: linear-gradient(90deg, #0a3fb5, #1e6df0);
+    color: #fff;
+    padding: 50px 0 20px;
+    border-radius: 50px;
+    margin-top: 50px;
+  }
+  
+  /* کانتینر اصلی */
+  .footer-container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+  
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+  }
+  
+  
+  .footer-col {
+    display: flex;
+    flex-direction: column;    
+    align-items: flex-start;
+  }
+  
+  /* عنوان ستون */
+  .footer-col h4 {
+    margin-bottom: 14px;
+    font-size: 16px;
+  }
+  
+  /* توضیح */
+  .footer-desc {
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 16px;
+    max-width: 260px;
+  }
+  
+  /* لیست‌ها */
+  .footer-col ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  
+    display: flex;
+    flex-direction: column;     /* 👈 مهم */
+    gap: 10px;
+  }
+  
+  .footer-col ul li {
+    font-size: 14px;
+  }
+  
+  /* لینک‌ها */
+  .footer-col a {
+    color: #e6edff;
+    text-decoration: none;
+    transition: 0.3s;
+  }
+  
+  .footer-col a:hover {
+    color: #fff;
+  }
+  
+  
+  .contact {
+    display: flex;
+    flex-direction: column;     
+    gap: 10px;
+    color: #fff;
+  }
+  
+  .contact li {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #fff;
+  }
+  
+  /* شبکه‌های اجتماعی */
+  .socials {
+    display: flex;
+    gap: 10px;
+  }
+  
+  .socials a {
+    width: 34px;
+    height: 34px;
+    background: rgba(255,255,255,0.15);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 6px;
+    color: #fff;
+    text-decoration: none;
+  }
+  
+  /* بخش پایین فوتر */
+  .footer-bottom {
+    border-top: 1px solid rgba(255,255,255,0.2);
+    margin-top: 30px;
+    padding-top: 15px;
+  
+    width: 90%;
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+  
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 13px;
+  }
+  
+  /* لینک‌های پایین */
+  .footer-links {
+    display: flex;
+    gap: 20px;
+  }
+  
+  .footer-links a {
+    color: #e6edff;
+    text-decoration: none;
+  }
+  
+  /* ریسپانسیو */
+  @media (max-width: 992px) {
+    .footer-container {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+  
+  @media (max-width: 576px) {
+    .footer-container {
+      grid-template-columns: 1fr;
+    }
+  
+    .footer-bottom {
+      flex-direction: column;
+      gap: 10px;
+      text-align: center;
+    }
+  }
+  
+  /* <!-- end footer --> */
+    

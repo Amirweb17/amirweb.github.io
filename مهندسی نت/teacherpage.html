@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TeachWebsite</title>
+    <link rel="stylesheet" href="TeacherPageStyle.css">
+</head>
+<body>
+          <!-- header start -->
+          <header>
+            <div class="contianer">
+                    <nav class="main-nav">
+                            <div class="nav-right">
+                                <a href="Mainpage.html"><img src="💻_ UI page/Home page/parisa/logo.svg" alt="logo"></a>
+                                <ul>
+                                    <li><a href="Mainpage.html">صفحه اصلی</a></li>
+                                    <li><a href="CoursesPage.html">معرفی دوره ها</a></li>
+                                    <li><a href="TeacherPage.html">لیست اساتید</a></li>
+                                    <li><a href="ListOfTeacher.html">سوالات متداول</a></li>
+                                    <li><a href="#about-us">درباره ما</a></li>
+                                </ul>
+                            </div>
+                            <div class="nav-left">
+                                    <a href="loginPage.html"><button  class="Enter">
+                                        ورود/ثبت نام
+                                    </button></a>
+                            </div>
+                    </nav>
+            </div>
+     </header>   
+     <!-- header end -->
+
+     
+     
+     <section class="teachers-section">
+       <h2 class="section-title">معرفی اساتید</h2>
+     
+       <div class="slider-wrapper">
+     
+         <button class="nav-btn" id="next">›</button>
+     
+         <div class="slider-viewport">
+           <div class="teacher-slider" id="slider">
+     
+             <div class="teacher-card">
+               <img src="/ChatGPT Image Dec 21, 2025, 11_15_25 PM.png">
+               <h3>علی رضایی</h3>
+               <p>مدرس طراحی رابط کاربری</p>
+             </div>
+     
+             <div class="teacher-card">
+               <img src="/2.png">
+               <h3>محمدرضا بابایی</h3>
+               <p>مدرس پایتون و AI</p>
+             </div>
+     
+             <div class="teacher-card">
+               <img src="/woman1.png">
+               <h3>سارا احمدی</h3>
+               <p>مدرس بک‌اند</p>
+             </div>
+     
+             <div class="teacher-card">
+               <img src="/HS.png">
+               <h3>حسین کریمی</h3>
+               <p>الگوریتم و ساختمان داده</p>
+             </div>
+     
+             <div class="teacher-card">
+               <img src="/woman2.png">
+               <h3>مینا شریفی</h3>
+               <p>جاوااسکریپت پیشرفته</p>
+             </div>
+     
+             <div class="teacher-card">
+               <img src="/man1.png">
+               <h3>رضا نادری</h3>
+               <p>وردپرس و PHP</p>
+             </div>
+     
+           </div>
+         </div>
+     
+         <button class="nav-btn" id="prev">‹</button>
+     
+       </div>
+     </section>
+     
+     <script>
+       const slider = document.getElementById("slider");
+       const cards = document.querySelectorAll(".teacher-card");
+       let index = 2; 
+     
+       function updateSlider() {
+         const cardWidth = cards[0].offsetWidth + 30;
+         slider.style.transform = `translateX(${index * cardWidth}px)`;
+     
+         cards.forEach(c => c.classList.remove("active"));
+         cards[index].classList.add("active");
+       }
+     
+       document.getElementById("prev").onclick = () => {
+         if (index < cards.length - 1) index++;
+         updateSlider();
+       };
+     
+       document.getElementById("next").onclick = () => {
+         if (index > 0) index--;
+         updateSlider();
+       };
+     
+       updateSlider();
+     </script>
+     
+     <!-- </body> -->
+     
+<section class="testimonial-section">
+    <h2 class="section-title">اساتید</h2>
+  
+    <div class="testimonial-grid">
+  
+      <div class="testimonial-card">
+        <div class="card-header">
+          <img src="/man3.png" alt="">
+          <h3>احمد مهرانی</h3>
+        </div>
+        <p class="card-text">
+          توسعه دهنده بک اند و دارای کارشناسی ارشد علوم کامپیوتر از دانشگاه امیرکبیر تهران،
+        </p>
+        <a  href="#" class="openConsult"><button>رزرو مشاوره</button></a>
+        <span class="quote">“</span>
+      </div>
+  
+      <div class="testimonial-card">
+        <div class="card-header">
+          <img src="/ChatGPT Image Dec 21, 2025, 11_15_25 PM.png" alt="">
+          <h3>علی رضایی</h3>
+        </div>
+        <p class="card-text">
+         طراح رابطه کاربری و تجربه کاربری و دارای کارشناسی گرافیک از دانشکده کامپیوتر تهران
+        </p>
+        <a  href="#" class="openConsult"><button>رزرو مشاوره</button></a>
+        <span class="quote">“</span>
+      </div>
+  
+      <div class="testimonial-card">
+        <div class="card-header">
+          <img src="/2.png" alt="">
+          <h3>محمدرضا بابایی</h3>
+        </div>
+        <p class="card-text">
+          متخصص هوش مصنوعی و دارای کترا از دانشگاه صنعتی شریفی
+        </p>
+        <a  href="#" class="openConsult"><button>رزرو مشاوره</button></a>
+        <span class="quote">“</span>
+      </div>
+  
+      <div class="testimonial-card">
+        <div class="card-header">
+          <img src="/woman1.png" alt="">
+          <h3>سارا احمدی</h3>
+        </div>
+        <p class="card-text">
+          متخصص لاراول و مدیر عامل و موسس شرکت ایران وب و دارای مدرک دکترای دانشگاه تهران در گرایش شبکه
+        </p>
+        <a  href="#" class="openConsult"><button>رزرو مشاوره</button></a>
+        <span class="quote">“</span>
+      </div>
+  
+      <div class="testimonial-card">
+        <div class="card-header">
+          <img src="/HS.png" alt="">
+          <h3>حسین کریمی</h3>
+        </div>
+        <p class="card-text">
+           متخصص پایگاه داده و دارای کارشناسی ارشد امنیت شبکه از دانشگاه اصفهان
+        </p>
+        <a  href="#" class="openConsult"><button>رزرو مشاوره</button></a>
+        <span class="quote">“</span>
+      </div>
+  
+      <div class="testimonial-card">
+        <div class="card-header">
+          <img src="/woman2.png" alt="">
+          <h3>مینا شریفی</h3>
+        </div>
+        <p class="card-text">
+          متخصص وب و توسعه دهنده فول استک و دارای مدرک دکترا از دانشگاه شیراز
+        </p>
+        <a  href="#" class="openConsult"><button>رزرو مشاوره</button></a>
+        <span class="quote">“</span>
+      </div>
+  
+    </div>
+    
+
+
+<!-- Overlay (بلر پس‌زمینه) -->
+<div class="modal-overlay" id="overlay"></div>
+
+<!-- Modal -->
+<div class="modal" id="consultModal">
+  <!-- دکمه بستن -->
+  <span class="close-btn" id="closeModal">×</span>
+
+  <h2>رزرو وقت مشاوره</h2>
+
+  <form id="consultForm">
+    <input type="text" placeholder="نام و نام خانوادگی">
+    <input type="text" placeholder="شماره تلفن">
+    <input type="date">
+    <button type="submit">رزرو وقت مشاوره</button>
+  </form>
+</div>
+<script>
+  const links = document.querySelectorAll(".openConsult");
+  const modal = document.getElementById("consultModal");
+  const overlay = document.getElementById("overlay");
+  const closeBtn = document.getElementById("closeModal");
+  const form = document.getElementById("consultForm");
+  const message = document.getElementById("formMessage");
+
+  links.forEach(link => {
+    link.addEventListener("click", e => {
+      e.preventDefault();
+      modal.classList.add("active");
+      overlay.classList.add("active");
+    });
+  });
+
+  closeBtn.addEventListener("click", closeModal);
+  overlay.addEventListener("click", closeModal);
+
+  function closeModal() {
+    modal.classList.remove("active");
+    overlay.classList.remove("active");
+    message.textContent = "";
+    form.reset();
+  }
+
+  form.addEventListener("submit", e => {
+    e.preventDefault();
+
+    const phone = form.querySelector('input[type="tel"]').value;
+    const phoneRegex = /^09\d{9}$/;
+
+    if (!phoneRegex.test(phone)) {
+      message.textContent = "شماره تلفن نامعتبر است";
+      message.style.color = "red";
+      return;
+    }
+
+    message.textContent = "رزرو وقت مشاوره با موفقیت انجام شد ✅";
+    message.style.color = "green";
+  });
+</script>
+
+                  <!-- start footer -->
+ <footer class="footer">
+  <div class="footer-container">
+
+    
+    <div class="footer-col">
+      <p class="footer-desc">
+        مهارت داشتن چیزی جز استمرار در یادگیری نیست!
+      </p>
+
+      <div class="socials">
+        <a href="#">f</a>
+        <a href="#">in</a>
+        <a href="#">🐦</a>
+        <a href="#">▶</a>
+      </div>
+    </div>
+
+    <!-- ستون 2 -->
+    <div class="footer-col">
+      <h4>دوره‌های SpeakUp</h4>
+      <ul>
+        <li><a href="#">آموزش پایتون</a></li>
+        <li><a href="#">آموزش وردپرس</a></li>
+        <li><a href="#">آموزش جاوااسکریپت</a></li>
+      </ul>
+    </div>
+
+    <!-- ستون 3 -->
+    <div class="footer-col">
+      <h4>محصولات</h4>
+      <ul>
+        <li><a href="#">صفحه اصلی</a></li>
+        <li><a href="#">درباره ما</a></li>
+        <li><a href="#">دوره ها</a></li>
+      </ul>
+    </div>
+
+    <!-- ستون 4 -->
+    <div class="footer-col">
+      <h4>اطلاعات تماس</h4>
+      <ul class="contact">
+        <li>📞 09333474866</li>
+        <li>✉ info@speakup.we</li>
+        <li>📍 تهران، میدان آزادی</li>
+      </ul>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2023 SpeakUp. تمامی حقوق محفوظ است.</p>
+
+    <div class="footer-links">
+      <a href="#">قوانین و شرایط</a>
+      <a href="#">حریم خصوصی</a>
+    </div>
+  </div>
+</footer>
+  <!-- end footer -->   
+</body>
